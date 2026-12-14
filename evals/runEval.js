@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
-import { scrubPhi } from "../src/redactor.js";
-import { extractAuditEvent } from "../src/extractor.js";
+import { scrubPhi } from "../src/services/redactor.js";
+import { extractAuditEvent } from "../src/services/extractor.js";
 
 async function runBenchmark() {
   const datasetPath = path.resolve("evals/dataset.json");

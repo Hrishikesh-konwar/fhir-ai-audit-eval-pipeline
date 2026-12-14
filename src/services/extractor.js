@@ -1,6 +1,6 @@
 import OpenAI from "openai";
 import { zodResponseFormat } from "openai/helpers/zod";
-import { FhirAuditExtractionSchema } from "./schemas.js";
+import { FhirAuditExtractionSchema } from "../schemas/schemas.js";
 
 const SYSTEM_PROMPT = `
 You are a HIPAA Healthcare Compliance & FHIR R4 Audit Specialist.
