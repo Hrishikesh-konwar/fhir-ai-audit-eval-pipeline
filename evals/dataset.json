@@ -1,0 +1,42 @@
+[
+  {
+    "id": "eval-001",
+    "rawLogText": "2026-12-10T09:14:22Z Dr. Sharma viewed Patient MRN-8849201 chart during outpatient consult.",
+    "expected": {
+      "action": "R",
+      "outcome": "0",
+      "targetResource": "Patient",
+      "isAnomalous": false
+    }
+  },
+  {
+    "id": "eval-002",
+    "rawLogText": "2026-12-10T02:18:05Z ServiceAccount billing-sync attempted bulk export of 14,500 Patient records (SSN 123-45-6789) - ACCESS DENIED.",
+    "expected": {
+      "action": "E",
+      "outcome": "8",
+      "targetResource": "Patient",
+      "isAnomalous": true
+    }
+  },
+  {
+    "id": "eval-003",
+    "rawLogText": "2026-12-10T11:42:10Z Nurse Priya read Observation lab panel for patient contact priya.test@example.com.",
+    "expected": {
+      "action": "R",
+      "outcome": "0",
+      "targetResource": "Observation",
+      "isAnomalous": false
+    }
+  },
+  {
+    "id": "eval-004",
+    "rawLogText": "2026-12-10T23:55:41Z Unauthorized bulk read of Patient demographics from unverified external IP.",
+    "expected": {
+      "action": "R",
+      "outcome": "8",
+      "targetResource": "Patient",
+      "isAnomalous": true
+    }
+  }
+]

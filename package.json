@@ -1,0 +1,17 @@
+{
+  "name": "fhir-ai-audit-eval-pipeline",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HIPAA-aware FHIR AuditEvent extraction and evaluation pipeline",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "eval": "node evals/runEval.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "openai": "^4.104.0",
+    "zod": "^3.25.76"
+  }
+}
